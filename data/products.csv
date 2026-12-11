@@ -1,0 +1,11 @@
+product_id,product_name,category,unit_cost
+P001,Laptop,Electronics,52000
+P002,Keyboard,Accessories,650
+P003,Mouse,Accessories,450
+P004,Monitor,Electronics,9800
+P005,Printer,Electronics,12500
+P006,Headphones,Accessories,1800
+P007,Webcam,Accessories,2200
+P008,Router,Networking,3200
+P009,SSD,Storage,4200
+P010,USB Drive,Storage,550

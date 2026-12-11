@@ -1,0 +1,6 @@
+supplier_id,supplier_name,lead_time,status
+S001,Apex Tech Supplies,5,Active
+S002,BluePeak Distribution,7,Active
+S003,CoreSource Traders,9,Active
+S004,Metro Wholesale,4,Active
+S005,Northstar Components,12,Active
